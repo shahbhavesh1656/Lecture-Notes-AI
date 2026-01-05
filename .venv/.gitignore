@@ -1,0 +1,13 @@
+
+venv/
+.env
+__pycache__/
+*.pyc
+*.log
+temp/
+*.wav
+*.mp4
+*.mkv
+*.avi
+*.dll
+*.lib
