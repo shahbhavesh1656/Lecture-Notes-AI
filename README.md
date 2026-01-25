@@ -215,3 +215,26 @@ Model College
 ## 📜 License
 
 This project is developed for academic and learning purposes.
+
+## 📸 Application Screenshots
+
+### 🏠 Main Interface
+![Main Interface](screenshots/interface.png)
+
+### 📤 File Upload
+![File Upload](screenshots/upload-files.png)
+
+### ⏳ Processing Content
+![Processing](screenshots/processing.png)
+
+### 📝 Generated Summary
+![Summary](screenshots/summary.png)
+
+### 🧠 Flashcards Generation
+![Flashcards](screenshots/flashcards.png)
+
+### 📜 Transcript View
+![Transcript](screenshots/transcript.png)
+
+### ❓ MCQ / Quiz Generation
+![MCQ Generation](screenshots/mcq.png)
